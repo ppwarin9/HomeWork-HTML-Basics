@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <title>404 Not Found</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        background: #fff;
+        color: #000;
+        padding: 50px;
+        text-align: center;
+      }
+      h1 {
+        font-size: 50px;
+        margin-bottom: 10px;
+      }
+      p {
+        color: #666;
+      }
+      .fake-btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background: #4285f4;
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+      }
+      .fake-btn:hover {
+        opacity: 0;
+        cursor: default;
+      }
+
+      .real-link {
+        text-decoration: none;
+        color: #ccc;
+        font-size: 12px;
+        cursor: default;
+      }
+      .real-link:hover {
+        color: #000;
+      }
+
+      .run-away {
+        display: inline-block;
+        transition: transform 0.1s;
+      }
+      .run-away:hover {
+        transform: translate(200px, -300px) rotate(90deg);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>404.</h1>
+    <p>That’s an error. The requested URL was not found on this server.</p>
+    <img
+      src="https://www.google.com/images/errors/robot.png"
+      alt="Robot error"
+    />
+    <br />
+
+    <a href="#" class="fake-btn">กลับหน้าหลัก</a>
+
+    <div class="run-away">
+      <a href="#" class="fake-btn" style="background: #ea4335">แจ้งปัญหา</a>
+    </div>
+
+    <p style="margin-top: 100px">
+      หากคุณคิดว่านี่คือข้อผิดพลาด
+      <a href="workshop.html" class="real-link">.</a> โปรดติดต่อผู้ดูแลระบบ
+    </p>
+  </body>
+</html>
